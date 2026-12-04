@@ -1,4 +1,4 @@
-Create a program using a while loop to print the sum of the first n natural numbers.
+/*Create a program using a while loop to print the sum of the first n natural numbers.*/
 
 #include <stdio.h>
 
