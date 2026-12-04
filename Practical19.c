@@ -1,4 +1,4 @@
-Write a program to display prime numbers between intervals using a function.
+/*Write a program to display prime numbers between intervals using a function.*/
 
 #include <stdio.h>
 
