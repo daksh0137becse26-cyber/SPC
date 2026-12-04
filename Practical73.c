@@ -1,0 +1,43 @@
+/*Write a C program that reads N integers into an array and an integer K, then prints the array after rotating it to the left by K positions. K may be larger than N.
+
+Input Format
+
+First line: an integer N.
+Second line: N space-separated integers.
+Third line: an integer K.
+Output Format
+
+A single line with the rotated array, elements separated by single spaces.
+Constraints
+
+1 ≤ N ≤ 100
+0 ≤ K ≤ 1000
+-10^4 ≤ element ≤ 10^4
+Sample Input
+
+5
+1 2 3 4 5
+2
+Sample Output
+
+3 4 5 1 2
+Explanation: After one left rotation: 2 3 4 5 1. After two: 3 4 5 1 2.
+  */
+
+#include <stdio.h>
+
+int main()
+{
+    int N,K;
+    scanf("%d",&N);
+    int a[N];
+    for(int i=0;i<N;i++){
+        scanf("%d",&a[i]);
+    }
+    scanf("%d",&K);
+    for(int i=0;i<N;i++){
+        printf("%d ",a[(i+K)%N]);
+    }
+    
+    return 0;
+}
