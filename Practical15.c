@@ -1,6 +1,7 @@
-Write the following programs using the switch case statement:
+/*Write the following programs using the switch case statement:
 (i) To check whether an input alphabet is a vowel or consonant
 (ii) To check whether a number is positive, negative or zero
+*/    
 
 //(i) Vowel or consonant
 
