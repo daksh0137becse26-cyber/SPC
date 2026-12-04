@@ -1,4 +1,4 @@
-Implement a program to generate the Fibonacci series.
+/*Implement a program to generate the Fibonacci series.*/
 
 #include <stdio.h>
 
