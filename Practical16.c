@@ -1,4 +1,4 @@
-Write a program to print the following patterns:
+/* Write a program to print the following patterns:
 (a) Left-aligned triangle
 
 *
@@ -16,6 +16,8 @@ Write a program to print the following patterns:
     * * * *
   * * * * *
 * * * * * *
+*/
+
 
 // (i) Left-aligned triangle
 
