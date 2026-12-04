@@ -1,4 +1,4 @@
-Write programs for: (a) printing the first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+/*Write programs for: (a) printing the first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.*/
 
 //(a) First 10 Fibonacci numbers
 
