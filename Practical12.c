@@ -1,4 +1,4 @@
-Create a program to check whether a number is an Armstrong number or not using a for loop.
+/*Create a program to check whether a number is an Armstrong number or not using a for loop.*/
 
 #include <stdio.h>
 
