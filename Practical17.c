@@ -1,4 +1,4 @@
-Write a program to print the following pattern:
+/*Write a program to print the following pattern:
 
 1  2  3  4  5  6
 2  4  6  8  10 12
@@ -6,6 +6,7 @@ Write a program to print the following pattern:
 4  8  12 16 20 24
 5  10 15 20 25 30
 6  12 18 24 30 36
+*/    
 
 #include <stdio.h>
 
